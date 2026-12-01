@@ -24,6 +24,7 @@ namespace Pulumi.Artifactory.Inputs
         /// The archive policy will archive packages based on how long ago they were created. For example, if this parameter is 2 then packages created more than 2 months ago will be archived as part of the policy.
         /// </summary>
         [Input("createdBeforeInMonths")]
+        [Obsolete(@"Use `CreatedBeforeInDays` instead of `CreatedBeforeInMonths`. Renamed to `CreatedBeforeInDays` starting in version 7.111.2.")]
         public Input<int>? CreatedBeforeInMonths { get; set; }
 
         [Input("excludedPackages")]
@@ -129,6 +130,7 @@ namespace Pulumi.Artifactory.Inputs
         /// The archive policy will archive packages based on how long ago they were downloaded. For example, if this parameter is 5 then packages downloaded more than 5 months ago will be archived as part of the policy.
         /// </summary>
         [Input("lastDownloadedBeforeInMonths")]
+        [Obsolete(@"Use `LastDownloadedBeforeInDays` instead of `LastDownloadedBeforeInMonths`. Renamed to `LastDownloadedBeforeInDays` starting in version 7.111.2.")]
         public Input<int>? LastDownloadedBeforeInMonths { get; set; }
 
         [Input("packageTypes", required: true)]

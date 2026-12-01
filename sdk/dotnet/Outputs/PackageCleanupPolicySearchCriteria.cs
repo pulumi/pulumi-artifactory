@@ -24,6 +24,7 @@ namespace Pulumi.Artifactory.Outputs
         /// 
         /// ~&gt;JFrog recommends using the `CreatedBeforeInMonths` condition to ensure that packages currently in use are not deleted.
         /// </summary>
+        [Obsolete(@"Use `CreatedBeforeInDays` instead of `CreatedBeforeInMonths`. Renamed to `CreatedBeforeInDays` starting in version 7.111.2.")]
         public readonly int? CreatedBeforeInMonths;
         /// <summary>
         /// Specify explicit package names that you want excluded from the policy. Only explicit names (and not patterns) are accepted.
@@ -72,6 +73,7 @@ namespace Pulumi.Artifactory.Outputs
         /// 
         /// ~&gt;JFrog recommends using the `LastDownloadedBeforeInMonths` condition to ensure that packages currently in use are not deleted.
         /// </summary>
+        [Obsolete(@"Use `LastDownloadedBeforeInDays` instead of `LastDownloadedBeforeInMonths`. Renamed to `LastDownloadedBeforeInDays` starting in version 7.111.2.")]
         public readonly int? LastDownloadedBeforeInMonths;
         /// <summary>
         /// The package types that are cleaned up by the policy. Support: alpine, ansible, cargo, chef, cocoapods, composer, conan, conda, debian, docker, gems, generic, go, gradle, helm, helmoci, huggingfaceml, machinelearning, maven, npm, nuget, oci, puppet, pypi, sbt, swift, terraform, terraformbackend, yum.
@@ -113,7 +115,9 @@ namespace Pulumi.Artifactory.Outputs
             ImmutableArray<string> repos)
         {
             CreatedBeforeInDays = createdBeforeInDays;
+#pragma warning disable CS0618
             CreatedBeforeInMonths = createdBeforeInMonths;
+#pragma warning restore CS0618
             ExcludedPackages = excludedPackages;
             ExcludedProperties = excludedProperties;
             ExcludedRepos = excludedRepos;
@@ -123,7 +127,9 @@ namespace Pulumi.Artifactory.Outputs
             IncludedProperties = includedProperties;
             KeepLastNVersions = keepLastNVersions;
             LastDownloadedBeforeInDays = lastDownloadedBeforeInDays;
+#pragma warning disable CS0618
             LastDownloadedBeforeInMonths = lastDownloadedBeforeInMonths;
+#pragma warning restore CS0618
             PackageTypes = packageTypes;
             Repos = repos;
         }

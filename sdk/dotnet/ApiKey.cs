@@ -47,6 +47,7 @@ namespace Pulumi.Artifactory
         /// The API key. Deprecated.
         /// </summary>
         [Output("apiKey")]
+        [Obsolete(@"Deprecated in favor of ""artifactory.ScopedToken"".")]
         public Output<string> Key { get; private set; } = null!;
 
 

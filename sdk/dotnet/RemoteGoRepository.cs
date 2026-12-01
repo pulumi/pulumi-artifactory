@@ -294,6 +294,7 @@ namespace Pulumi.Artifactory
         public Output<bool> RetrieveSha256FromServer { get; private set; } = null!;
 
         [Output("shareConfiguration")]
+        [Obsolete(@"No longer supported")]
         public Output<bool> ShareConfiguration { get; private set; } = null!;
 
         /// <summary>
@@ -673,6 +674,7 @@ namespace Pulumi.Artifactory
         public Input<bool>? RetrieveSha256FromServer { get; set; }
 
         [Input("shareConfiguration")]
+        [Obsolete(@"No longer supported")]
         public Input<bool>? ShareConfiguration { get; set; }
 
         /// <summary>
@@ -1009,6 +1011,7 @@ namespace Pulumi.Artifactory
         public Input<bool>? RetrieveSha256FromServer { get; set; }
 
         [Input("shareConfiguration")]
+        [Obsolete(@"No longer supported")]
         public Input<bool>? ShareConfiguration { get; set; }
 
         /// <summary>

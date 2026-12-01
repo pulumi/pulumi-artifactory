@@ -171,6 +171,7 @@ namespace Pulumi.Artifactory
         /// When set, the repository will use the deprecated trivial layout.
         /// </summary>
         [Input("trivialLayout")]
+        [Obsolete(@"You shouldn't be using this")]
         public bool? TrivialLayout { get; set; }
 
         [Input("xrayIndex")]
@@ -268,6 +269,7 @@ namespace Pulumi.Artifactory
         /// When set, the repository will use the deprecated trivial layout.
         /// </summary>
         [Input("trivialLayout")]
+        [Obsolete(@"You shouldn't be using this")]
         public Input<bool>? TrivialLayout { get; set; }
 
         [Input("xrayIndex")]
@@ -318,6 +320,7 @@ namespace Pulumi.Artifactory
         /// <summary>
         /// When set, the repository will use the deprecated trivial layout.
         /// </summary>
+        [Obsolete(@"You shouldn't be using this")]
         public readonly bool? TrivialLayout;
         public readonly bool? XrayIndex;
 
@@ -384,7 +387,9 @@ namespace Pulumi.Artifactory
             PropertySets = propertySets;
             RepoLayoutRef = repoLayoutRef;
             SecondaryKeypairRef = secondaryKeypairRef;
+#pragma warning disable CS0618
             TrivialLayout = trivialLayout;
+#pragma warning restore CS0618
             XrayIndex = xrayIndex;
         }
     }
