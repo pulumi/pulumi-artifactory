@@ -187,6 +187,7 @@ namespace Pulumi.Artifactory
         public string? SecondaryKeypairRef { get; set; }
 
         [Input("trivialLayout")]
+        [Obsolete(@"You shouldn't be using this")]
         public bool? TrivialLayout { get; set; }
 
         [Input("xrayIndex")]
@@ -300,6 +301,7 @@ namespace Pulumi.Artifactory
         public Input<string>? SecondaryKeypairRef { get; set; }
 
         [Input("trivialLayout")]
+        [Obsolete(@"You shouldn't be using this")]
         public Input<bool>? TrivialLayout { get; set; }
 
         [Input("xrayIndex")]
@@ -353,6 +355,7 @@ namespace Pulumi.Artifactory
         public readonly string? Proxy;
         public readonly string? RepoLayoutRef;
         public readonly string? SecondaryKeypairRef;
+        [Obsolete(@"You shouldn't be using this")]
         public readonly bool? TrivialLayout;
         public readonly bool? XrayIndex;
 
@@ -431,7 +434,9 @@ namespace Pulumi.Artifactory
             Proxy = proxy;
             RepoLayoutRef = repoLayoutRef;
             SecondaryKeypairRef = secondaryKeypairRef;
+#pragma warning disable CS0618
             TrivialLayout = trivialLayout;
+#pragma warning restore CS0618
             XrayIndex = xrayIndex;
         }
     }

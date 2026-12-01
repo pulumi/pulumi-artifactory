@@ -26,6 +26,7 @@ namespace Pulumi.Artifactory.Inputs
         /// ~&gt;JFrog recommends using the `CreatedBeforeInMonths` condition to ensure that packages currently in use are not deleted.
         /// </summary>
         [Input("createdBeforeInMonths")]
+        [Obsolete(@"Use `CreatedBeforeInDays` instead of `CreatedBeforeInMonths`. Renamed to `CreatedBeforeInDays` starting in version 7.111.2.")]
         public Input<int>? CreatedBeforeInMonths { get; set; }
 
         [Input("excludedPackages")]
@@ -130,6 +131,7 @@ namespace Pulumi.Artifactory.Inputs
         /// ~&gt;JFrog recommends using the `LastDownloadedBeforeInMonths` condition to ensure that packages currently in use are not deleted.
         /// </summary>
         [Input("lastDownloadedBeforeInMonths")]
+        [Obsolete(@"Use `LastDownloadedBeforeInDays` instead of `LastDownloadedBeforeInMonths`. Renamed to `LastDownloadedBeforeInDays` starting in version 7.111.2.")]
         public Input<int>? LastDownloadedBeforeInMonths { get; set; }
 
         [Input("packageTypes", required: true)]

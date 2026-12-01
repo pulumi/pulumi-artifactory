@@ -187,6 +187,7 @@ namespace Pulumi.Artifactory
         /// When set, the repository will use the deprecated trivial layout.
         /// </summary>
         [Output("trivialLayout")]
+        [Obsolete(@"You shouldn't be using this")]
         public Output<bool?> TrivialLayout { get; private set; } = null!;
 
         /// <summary>
@@ -395,6 +396,7 @@ namespace Pulumi.Artifactory
         /// When set, the repository will use the deprecated trivial layout.
         /// </summary>
         [Input("trivialLayout")]
+        [Obsolete(@"You shouldn't be using this")]
         public Input<bool>? TrivialLayout { get; set; }
 
         /// <summary>
@@ -568,6 +570,7 @@ namespace Pulumi.Artifactory
         /// When set, the repository will use the deprecated trivial layout.
         /// </summary>
         [Input("trivialLayout")]
+        [Obsolete(@"You shouldn't be using this")]
         public Input<bool>? TrivialLayout { get; set; }
 
         /// <summary>
