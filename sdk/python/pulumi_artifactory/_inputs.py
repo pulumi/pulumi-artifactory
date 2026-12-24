@@ -14727,16 +14727,16 @@ class VaultConfigurationConfigMountArgs:
 
 
 class GetFederatedAlpineRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -14744,14 +14744,14 @@ class GetFederatedAlpineRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedAlpineRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -14760,7 +14760,7 @@ class GetFederatedAlpineRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -14768,45 +14768,45 @@ class GetFederatedAlpineRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedAnsibleRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -14814,14 +14814,14 @@ class GetFederatedAnsibleRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedAnsibleRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -14830,7 +14830,7 @@ class GetFederatedAnsibleRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -14838,45 +14838,45 @@ class GetFederatedAnsibleRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedBowerRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -14884,14 +14884,14 @@ class GetFederatedBowerRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedBowerRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -14900,7 +14900,7 @@ class GetFederatedBowerRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -14908,45 +14908,45 @@ class GetFederatedBowerRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedCargoRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -14954,14 +14954,14 @@ class GetFederatedCargoRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedCargoRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -14970,7 +14970,7 @@ class GetFederatedCargoRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -14978,45 +14978,45 @@ class GetFederatedCargoRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedChefRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15024,14 +15024,14 @@ class GetFederatedChefRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedChefRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15040,7 +15040,7 @@ class GetFederatedChefRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15048,45 +15048,45 @@ class GetFederatedChefRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedCocoapodsRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15094,14 +15094,14 @@ class GetFederatedCocoapodsRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedCocoapodsRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15110,7 +15110,7 @@ class GetFederatedCocoapodsRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15118,45 +15118,45 @@ class GetFederatedCocoapodsRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedComposerRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15164,14 +15164,14 @@ class GetFederatedComposerRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedComposerRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15180,7 +15180,7 @@ class GetFederatedComposerRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15188,45 +15188,45 @@ class GetFederatedComposerRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedConanRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15234,14 +15234,14 @@ class GetFederatedConanRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedConanRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15250,7 +15250,7 @@ class GetFederatedConanRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15258,45 +15258,45 @@ class GetFederatedConanRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedCondaRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15304,14 +15304,14 @@ class GetFederatedCondaRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedCondaRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15320,7 +15320,7 @@ class GetFederatedCondaRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15328,45 +15328,45 @@ class GetFederatedCondaRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedCranRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15374,14 +15374,14 @@ class GetFederatedCranRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedCranRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15390,7 +15390,7 @@ class GetFederatedCranRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15398,45 +15398,45 @@ class GetFederatedCranRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedDebianRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15444,14 +15444,14 @@ class GetFederatedDebianRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedDebianRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15460,7 +15460,7 @@ class GetFederatedDebianRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15468,44 +15468,44 @@ class GetFederatedDebianRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedDockerRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repositoryName
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15513,13 +15513,13 @@ class GetFederatedDockerRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedDockerRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repositoryName
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repositoryName
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15528,52 +15528,52 @@ class GetFederatedDockerRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repositoryName
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedDockerV1RepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15581,14 +15581,14 @@ class GetFederatedDockerV1RepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedDockerV1RepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15597,7 +15597,7 @@ class GetFederatedDockerV1RepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15605,45 +15605,45 @@ class GetFederatedDockerV1RepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedDockerV2RepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15651,14 +15651,14 @@ class GetFederatedDockerV2RepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedDockerV2RepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15667,7 +15667,7 @@ class GetFederatedDockerV2RepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15675,45 +15675,45 @@ class GetFederatedDockerV2RepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedGemsRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15721,14 +15721,14 @@ class GetFederatedGemsRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedGemsRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15737,7 +15737,7 @@ class GetFederatedGemsRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15745,45 +15745,45 @@ class GetFederatedGemsRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedGenericRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15791,14 +15791,14 @@ class GetFederatedGenericRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedGenericRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15807,7 +15807,7 @@ class GetFederatedGenericRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15815,45 +15815,45 @@ class GetFederatedGenericRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedGitlfsRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15861,14 +15861,14 @@ class GetFederatedGitlfsRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedGitlfsRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15877,7 +15877,7 @@ class GetFederatedGitlfsRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15885,45 +15885,45 @@ class GetFederatedGitlfsRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedGoRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -15931,14 +15931,14 @@ class GetFederatedGoRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedGoRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -15947,7 +15947,7 @@ class GetFederatedGoRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -15955,45 +15955,45 @@ class GetFederatedGoRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedGradleRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16001,14 +16001,14 @@ class GetFederatedGradleRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedGradleRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16017,7 +16017,7 @@ class GetFederatedGradleRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16025,45 +16025,45 @@ class GetFederatedGradleRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedHelmRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16071,14 +16071,14 @@ class GetFederatedHelmRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedHelmRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16087,7 +16087,7 @@ class GetFederatedHelmRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16095,45 +16095,45 @@ class GetFederatedHelmRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedHelmociRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16141,14 +16141,14 @@ class GetFederatedHelmociRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedHelmociRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16157,7 +16157,7 @@ class GetFederatedHelmociRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16165,44 +16165,44 @@ class GetFederatedHelmociRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedHuggingfacemlRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repositoryName
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16210,13 +16210,13 @@ class GetFederatedHuggingfacemlRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedHuggingfacemlRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repositoryName
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repositoryName
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16225,52 +16225,52 @@ class GetFederatedHuggingfacemlRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repositoryName
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedIvyRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16278,14 +16278,14 @@ class GetFederatedIvyRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedIvyRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16294,7 +16294,7 @@ class GetFederatedIvyRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16302,45 +16302,45 @@ class GetFederatedIvyRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedMavenRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16348,14 +16348,14 @@ class GetFederatedMavenRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedMavenRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16364,7 +16364,7 @@ class GetFederatedMavenRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16372,45 +16372,45 @@ class GetFederatedMavenRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedNpmRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16418,14 +16418,14 @@ class GetFederatedNpmRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedNpmRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16434,7 +16434,7 @@ class GetFederatedNpmRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16442,45 +16442,45 @@ class GetFederatedNpmRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedNugetRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16488,14 +16488,14 @@ class GetFederatedNugetRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedNugetRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16504,7 +16504,7 @@ class GetFederatedNugetRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16512,45 +16512,45 @@ class GetFederatedNugetRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedOciRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16558,14 +16558,14 @@ class GetFederatedOciRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedOciRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16574,7 +16574,7 @@ class GetFederatedOciRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16582,45 +16582,45 @@ class GetFederatedOciRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedOpkgRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16628,14 +16628,14 @@ class GetFederatedOpkgRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedOpkgRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16644,7 +16644,7 @@ class GetFederatedOpkgRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16652,45 +16652,45 @@ class GetFederatedOpkgRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedPuppetRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16698,14 +16698,14 @@ class GetFederatedPuppetRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedPuppetRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16714,7 +16714,7 @@ class GetFederatedPuppetRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16722,45 +16722,45 @@ class GetFederatedPuppetRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedPypiRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16768,14 +16768,14 @@ class GetFederatedPypiRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedPypiRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16784,7 +16784,7 @@ class GetFederatedPypiRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16792,44 +16792,44 @@ class GetFederatedPypiRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedReleasebundlesRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repositoryName
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16837,13 +16837,13 @@ class GetFederatedReleasebundlesRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedReleasebundlesRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repositoryName
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repositoryName
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16852,52 +16852,52 @@ class GetFederatedReleasebundlesRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled status of my own member. The config will be updated on the other federated members automatically.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repositoryName
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedRpmRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16905,14 +16905,14 @@ class GetFederatedRpmRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedRpmRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16921,7 +16921,7 @@ class GetFederatedRpmRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16929,45 +16929,45 @@ class GetFederatedRpmRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedSbtRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -16975,14 +16975,14 @@ class GetFederatedSbtRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedSbtRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -16991,7 +16991,7 @@ class GetFederatedSbtRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -16999,45 +16999,45 @@ class GetFederatedSbtRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedSwiftRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -17045,14 +17045,14 @@ class GetFederatedSwiftRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedSwiftRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -17061,7 +17061,7 @@ class GetFederatedSwiftRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -17069,45 +17069,45 @@ class GetFederatedSwiftRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedTerraformModuleRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -17115,14 +17115,14 @@ class GetFederatedTerraformModuleRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedTerraformModuleRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -17131,7 +17131,7 @@ class GetFederatedTerraformModuleRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -17139,45 +17139,45 @@ class GetFederatedTerraformModuleRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedTerraformProviderRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -17185,14 +17185,14 @@ class GetFederatedTerraformProviderRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedTerraformProviderRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -17201,7 +17201,7 @@ class GetFederatedTerraformProviderRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -17209,45 +17209,45 @@ class GetFederatedTerraformProviderRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetFederatedVagrantRepositoryMemberArgsDict(TypedDict):
-    enabled: _builtins.bool
+    enabled: pulumi.Input[_builtins.bool]
     """
     Represents the active state of the federated member. It is supported to change the enabled
     status of my own member. The config will be updated on the other federated members automatically.
     """
-    url: _builtins.str
+    url: pulumi.Input[_builtins.str]
     """
     Full URL to ending with the repository name.
     """
-    access_token: NotRequired[_builtins.str]
+    access_token: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
     """
@@ -17255,14 +17255,14 @@ class GetFederatedVagrantRepositoryMemberArgsDict(TypedDict):
 @pulumi.input_type
 class GetFederatedVagrantRepositoryMemberArgs:
     def __init__(__self__, *,
-                 enabled: _builtins.bool,
-                 url: _builtins.str,
-                 access_token: Optional[_builtins.str] = None):
+                 enabled: pulumi.Input[_builtins.bool],
+                 url: pulumi.Input[_builtins.str],
+                 access_token: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.bool enabled: Represents the active state of the federated member. It is supported to change the enabled
+        :param pulumi.Input[_builtins.bool] enabled: Represents the active state of the federated member. It is supported to change the enabled
                status of my own member. The config will be updated on the other federated members automatically.
-        :param _builtins.str url: Full URL to ending with the repository name.
-        :param _builtins.str access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
+        :param pulumi.Input[_builtins.str] url: Full URL to ending with the repository name.
+        :param pulumi.Input[_builtins.str] access_token: Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         pulumi.set(__self__, "enabled", enabled)
         pulumi.set(__self__, "url", url)
@@ -17271,7 +17271,7 @@ class GetFederatedVagrantRepositoryMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> _builtins.bool:
+    def enabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Represents the active state of the federated member. It is supported to change the enabled
         status of my own member. The config will be updated on the other federated members automatically.
@@ -17279,47 +17279,47 @@ class GetFederatedVagrantRepositoryMemberArgs:
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: _builtins.bool):
+    def enabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter
-    def url(self) -> _builtins.str:
+    def url(self) -> pulumi.Input[_builtins.str]:
         """
         Full URL to ending with the repository name.
         """
         return pulumi.get(self, "url")
 
     @url.setter
-    def url(self, value: _builtins.str):
+    def url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "url", value)
 
     @_builtins.property
     @pulumi.getter(name="accessToken")
-    def access_token(self) -> Optional[_builtins.str]:
+    def access_token(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Admin access token for this member Artifactory instance. Used in conjunction with `cleanup_on_delete` attribute when Access Federation for access tokens is not enabled.
         """
         return pulumi.get(self, "access_token")
 
     @access_token.setter
-    def access_token(self, value: Optional[_builtins.str]):
+    def access_token(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "access_token", value)
 
 
 class GetPermissionTargetBuildArgsDict(TypedDict):
-    repositories: Sequence[_builtins.str]
+    repositories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     List of repositories this permission target is applicable for. You can specify the
     name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
     repositories and `ANY LOCAL` for all local repositories. The default value will be `[]` if nothing is specified.
     """
-    actions: NotRequired['GetPermissionTargetBuildActionsArgsDict']
-    excludes_patterns: NotRequired[Sequence[_builtins.str]]
+    actions: NotRequired[pulumi.Input[Optional['GetPermissionTargetBuildActionsArgsDict']]]
+    excludes_patterns: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Pattern of artifacts to exclude.
     """
-    includes_patterns: NotRequired[Sequence[_builtins.str]]
+    includes_patterns: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Pattern of artifacts to include.
     """
@@ -17327,16 +17327,16 @@ class GetPermissionTargetBuildArgsDict(TypedDict):
 @pulumi.input_type
 class GetPermissionTargetBuildArgs:
     def __init__(__self__, *,
-                 repositories: Sequence[_builtins.str],
-                 actions: Optional['GetPermissionTargetBuildActionsArgs'] = None,
-                 excludes_patterns: Optional[Sequence[_builtins.str]] = None,
-                 includes_patterns: Optional[Sequence[_builtins.str]] = None):
+                 repositories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 actions: pulumi.Input[Optional['GetPermissionTargetBuildActionsArgs']] = None,
+                 excludes_patterns: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 includes_patterns: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param Sequence[_builtins.str] repositories: List of repositories this permission target is applicable for. You can specify the
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] repositories: List of repositories this permission target is applicable for. You can specify the
                name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
                repositories and `ANY LOCAL` for all local repositories. The default value will be `[]` if nothing is specified.
-        :param Sequence[_builtins.str] excludes_patterns: Pattern of artifacts to exclude.
-        :param Sequence[_builtins.str] includes_patterns: Pattern of artifacts to include.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] excludes_patterns: Pattern of artifacts to exclude.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] includes_patterns: Pattern of artifacts to include.
         """
         pulumi.set(__self__, "repositories", repositories)
         if actions is not None:
@@ -17348,7 +17348,7 @@ class GetPermissionTargetBuildArgs:
 
     @_builtins.property
     @pulumi.getter
-    def repositories(self) -> Sequence[_builtins.str]:
+    def repositories(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         List of repositories this permission target is applicable for. You can specify the
         name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
@@ -17357,49 +17357,49 @@ class GetPermissionTargetBuildArgs:
         return pulumi.get(self, "repositories")
 
     @repositories.setter
-    def repositories(self, value: Sequence[_builtins.str]):
+    def repositories(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "repositories", value)
 
     @_builtins.property
     @pulumi.getter
-    def actions(self) -> Optional['GetPermissionTargetBuildActionsArgs']:
+    def actions(self) -> pulumi.Input[Optional['GetPermissionTargetBuildActionsArgs']]:
         return pulumi.get(self, "actions")
 
     @actions.setter
-    def actions(self, value: Optional['GetPermissionTargetBuildActionsArgs']):
+    def actions(self, value: pulumi.Input[Optional['GetPermissionTargetBuildActionsArgs']]):
         pulumi.set(self, "actions", value)
 
     @_builtins.property
     @pulumi.getter(name="excludesPatterns")
-    def excludes_patterns(self) -> Optional[Sequence[_builtins.str]]:
+    def excludes_patterns(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Pattern of artifacts to exclude.
         """
         return pulumi.get(self, "excludes_patterns")
 
     @excludes_patterns.setter
-    def excludes_patterns(self, value: Optional[Sequence[_builtins.str]]):
+    def excludes_patterns(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "excludes_patterns", value)
 
     @_builtins.property
     @pulumi.getter(name="includesPatterns")
-    def includes_patterns(self) -> Optional[Sequence[_builtins.str]]:
+    def includes_patterns(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Pattern of artifacts to include.
         """
         return pulumi.get(self, "includes_patterns")
 
     @includes_patterns.setter
-    def includes_patterns(self, value: Optional[Sequence[_builtins.str]]):
+    def includes_patterns(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "includes_patterns", value)
 
 
 class GetPermissionTargetBuildActionsArgsDict(TypedDict):
-    groups: NotRequired[Sequence['GetPermissionTargetBuildActionsGroupArgsDict']]
+    groups: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsGroupArgsDict']]]]]
     """
     Groups this permission applies for.
     """
-    users: NotRequired[Sequence['GetPermissionTargetBuildActionsUserArgsDict']]
+    users: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsUserArgsDict']]]]]
     """
     Users this permission target applies for.
     """
@@ -17407,11 +17407,11 @@ class GetPermissionTargetBuildActionsArgsDict(TypedDict):
 @pulumi.input_type
 class GetPermissionTargetBuildActionsArgs:
     def __init__(__self__, *,
-                 groups: Optional[Sequence['GetPermissionTargetBuildActionsGroupArgs']] = None,
-                 users: Optional[Sequence['GetPermissionTargetBuildActionsUserArgs']] = None):
+                 groups: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsGroupArgs']]]] = None,
+                 users: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsUserArgs']]]] = None):
         """
-        :param Sequence['GetPermissionTargetBuildActionsGroupArgs'] groups: Groups this permission applies for.
-        :param Sequence['GetPermissionTargetBuildActionsUserArgs'] users: Users this permission target applies for.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPermissionTargetBuildActionsGroupArgs']]] groups: Groups this permission applies for.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPermissionTargetBuildActionsUserArgs']]] users: Users this permission target applies for.
         """
         if groups is not None:
             pulumi.set(__self__, "groups", groups)
@@ -17420,122 +17420,122 @@ class GetPermissionTargetBuildActionsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def groups(self) -> Optional[Sequence['GetPermissionTargetBuildActionsGroupArgs']]:
+    def groups(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsGroupArgs']]]]:
         """
         Groups this permission applies for.
         """
         return pulumi.get(self, "groups")
 
     @groups.setter
-    def groups(self, value: Optional[Sequence['GetPermissionTargetBuildActionsGroupArgs']]):
+    def groups(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsGroupArgs']]]]):
         pulumi.set(self, "groups", value)
 
     @_builtins.property
     @pulumi.getter
-    def users(self) -> Optional[Sequence['GetPermissionTargetBuildActionsUserArgs']]:
+    def users(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsUserArgs']]]]:
         """
         Users this permission target applies for.
         """
         return pulumi.get(self, "users")
 
     @users.setter
-    def users(self, value: Optional[Sequence['GetPermissionTargetBuildActionsUserArgs']]):
+    def users(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetBuildActionsUserArgs']]]]):
         pulumi.set(self, "users", value)
 
 
 class GetPermissionTargetBuildActionsGroupArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the permission target.
     """
-    permissions: Sequence[_builtins.str]
+    permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
 
 @pulumi.input_type
 class GetPermissionTargetBuildActionsGroupArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 permissions: Sequence[_builtins.str]):
+                 name: pulumi.Input[_builtins.str],
+                 permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str name: Name of the permission target.
+        :param pulumi.Input[_builtins.str] name: Name of the permission target.
         """
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "permissions", permissions)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the permission target.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def permissions(self) -> Sequence[_builtins.str]:
+    def permissions(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         return pulumi.get(self, "permissions")
 
     @permissions.setter
-    def permissions(self, value: Sequence[_builtins.str]):
+    def permissions(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "permissions", value)
 
 
 class GetPermissionTargetBuildActionsUserArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the permission target.
     """
-    permissions: Sequence[_builtins.str]
+    permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
 
 @pulumi.input_type
 class GetPermissionTargetBuildActionsUserArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 permissions: Sequence[_builtins.str]):
+                 name: pulumi.Input[_builtins.str],
+                 permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str name: Name of the permission target.
+        :param pulumi.Input[_builtins.str] name: Name of the permission target.
         """
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "permissions", permissions)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the permission target.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def permissions(self) -> Sequence[_builtins.str]:
+    def permissions(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         return pulumi.get(self, "permissions")
 
     @permissions.setter
-    def permissions(self, value: Sequence[_builtins.str]):
+    def permissions(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "permissions", value)
 
 
 class GetPermissionTargetReleaseBundleArgsDict(TypedDict):
-    repositories: Sequence[_builtins.str]
+    repositories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     List of repositories this permission target is applicable for. You can specify the
     name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
     repositories and `ANY LOCAL` for all local repositories. The default value will be `[]` if nothing is specified.
     """
-    actions: NotRequired['GetPermissionTargetReleaseBundleActionsArgsDict']
-    excludes_patterns: NotRequired[Sequence[_builtins.str]]
+    actions: NotRequired[pulumi.Input[Optional['GetPermissionTargetReleaseBundleActionsArgsDict']]]
+    excludes_patterns: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Pattern of artifacts to exclude.
     """
-    includes_patterns: NotRequired[Sequence[_builtins.str]]
+    includes_patterns: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Pattern of artifacts to include.
     """
@@ -17543,16 +17543,16 @@ class GetPermissionTargetReleaseBundleArgsDict(TypedDict):
 @pulumi.input_type
 class GetPermissionTargetReleaseBundleArgs:
     def __init__(__self__, *,
-                 repositories: Sequence[_builtins.str],
-                 actions: Optional['GetPermissionTargetReleaseBundleActionsArgs'] = None,
-                 excludes_patterns: Optional[Sequence[_builtins.str]] = None,
-                 includes_patterns: Optional[Sequence[_builtins.str]] = None):
+                 repositories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 actions: pulumi.Input[Optional['GetPermissionTargetReleaseBundleActionsArgs']] = None,
+                 excludes_patterns: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 includes_patterns: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param Sequence[_builtins.str] repositories: List of repositories this permission target is applicable for. You can specify the
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] repositories: List of repositories this permission target is applicable for. You can specify the
                name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
                repositories and `ANY LOCAL` for all local repositories. The default value will be `[]` if nothing is specified.
-        :param Sequence[_builtins.str] excludes_patterns: Pattern of artifacts to exclude.
-        :param Sequence[_builtins.str] includes_patterns: Pattern of artifacts to include.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] excludes_patterns: Pattern of artifacts to exclude.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] includes_patterns: Pattern of artifacts to include.
         """
         pulumi.set(__self__, "repositories", repositories)
         if actions is not None:
@@ -17564,7 +17564,7 @@ class GetPermissionTargetReleaseBundleArgs:
 
     @_builtins.property
     @pulumi.getter
-    def repositories(self) -> Sequence[_builtins.str]:
+    def repositories(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         List of repositories this permission target is applicable for. You can specify the
         name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
@@ -17573,49 +17573,49 @@ class GetPermissionTargetReleaseBundleArgs:
         return pulumi.get(self, "repositories")
 
     @repositories.setter
-    def repositories(self, value: Sequence[_builtins.str]):
+    def repositories(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "repositories", value)
 
     @_builtins.property
     @pulumi.getter
-    def actions(self) -> Optional['GetPermissionTargetReleaseBundleActionsArgs']:
+    def actions(self) -> pulumi.Input[Optional['GetPermissionTargetReleaseBundleActionsArgs']]:
         return pulumi.get(self, "actions")
 
     @actions.setter
-    def actions(self, value: Optional['GetPermissionTargetReleaseBundleActionsArgs']):
+    def actions(self, value: pulumi.Input[Optional['GetPermissionTargetReleaseBundleActionsArgs']]):
         pulumi.set(self, "actions", value)
 
     @_builtins.property
     @pulumi.getter(name="excludesPatterns")
-    def excludes_patterns(self) -> Optional[Sequence[_builtins.str]]:
+    def excludes_patterns(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Pattern of artifacts to exclude.
         """
         return pulumi.get(self, "excludes_patterns")
 
     @excludes_patterns.setter
-    def excludes_patterns(self, value: Optional[Sequence[_builtins.str]]):
+    def excludes_patterns(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "excludes_patterns", value)
 
     @_builtins.property
     @pulumi.getter(name="includesPatterns")
-    def includes_patterns(self) -> Optional[Sequence[_builtins.str]]:
+    def includes_patterns(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Pattern of artifacts to include.
         """
         return pulumi.get(self, "includes_patterns")
 
     @includes_patterns.setter
-    def includes_patterns(self, value: Optional[Sequence[_builtins.str]]):
+    def includes_patterns(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "includes_patterns", value)
 
 
 class GetPermissionTargetReleaseBundleActionsArgsDict(TypedDict):
-    groups: NotRequired[Sequence['GetPermissionTargetReleaseBundleActionsGroupArgsDict']]
+    groups: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsGroupArgsDict']]]]]
     """
     Groups this permission applies for.
     """
-    users: NotRequired[Sequence['GetPermissionTargetReleaseBundleActionsUserArgsDict']]
+    users: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsUserArgsDict']]]]]
     """
     Users this permission target applies for.
     """
@@ -17623,11 +17623,11 @@ class GetPermissionTargetReleaseBundleActionsArgsDict(TypedDict):
 @pulumi.input_type
 class GetPermissionTargetReleaseBundleActionsArgs:
     def __init__(__self__, *,
-                 groups: Optional[Sequence['GetPermissionTargetReleaseBundleActionsGroupArgs']] = None,
-                 users: Optional[Sequence['GetPermissionTargetReleaseBundleActionsUserArgs']] = None):
+                 groups: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsGroupArgs']]]] = None,
+                 users: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsUserArgs']]]] = None):
         """
-        :param Sequence['GetPermissionTargetReleaseBundleActionsGroupArgs'] groups: Groups this permission applies for.
-        :param Sequence['GetPermissionTargetReleaseBundleActionsUserArgs'] users: Users this permission target applies for.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsGroupArgs']]] groups: Groups this permission applies for.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsUserArgs']]] users: Users this permission target applies for.
         """
         if groups is not None:
             pulumi.set(__self__, "groups", groups)
@@ -17636,122 +17636,122 @@ class GetPermissionTargetReleaseBundleActionsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def groups(self) -> Optional[Sequence['GetPermissionTargetReleaseBundleActionsGroupArgs']]:
+    def groups(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsGroupArgs']]]]:
         """
         Groups this permission applies for.
         """
         return pulumi.get(self, "groups")
 
     @groups.setter
-    def groups(self, value: Optional[Sequence['GetPermissionTargetReleaseBundleActionsGroupArgs']]):
+    def groups(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsGroupArgs']]]]):
         pulumi.set(self, "groups", value)
 
     @_builtins.property
     @pulumi.getter
-    def users(self) -> Optional[Sequence['GetPermissionTargetReleaseBundleActionsUserArgs']]:
+    def users(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsUserArgs']]]]:
         """
         Users this permission target applies for.
         """
         return pulumi.get(self, "users")
 
     @users.setter
-    def users(self, value: Optional[Sequence['GetPermissionTargetReleaseBundleActionsUserArgs']]):
+    def users(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetReleaseBundleActionsUserArgs']]]]):
         pulumi.set(self, "users", value)
 
 
 class GetPermissionTargetReleaseBundleActionsGroupArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the permission target.
     """
-    permissions: Sequence[_builtins.str]
+    permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
 
 @pulumi.input_type
 class GetPermissionTargetReleaseBundleActionsGroupArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 permissions: Sequence[_builtins.str]):
+                 name: pulumi.Input[_builtins.str],
+                 permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str name: Name of the permission target.
+        :param pulumi.Input[_builtins.str] name: Name of the permission target.
         """
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "permissions", permissions)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the permission target.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def permissions(self) -> Sequence[_builtins.str]:
+    def permissions(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         return pulumi.get(self, "permissions")
 
     @permissions.setter
-    def permissions(self, value: Sequence[_builtins.str]):
+    def permissions(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "permissions", value)
 
 
 class GetPermissionTargetReleaseBundleActionsUserArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the permission target.
     """
-    permissions: Sequence[_builtins.str]
+    permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
 
 @pulumi.input_type
 class GetPermissionTargetReleaseBundleActionsUserArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 permissions: Sequence[_builtins.str]):
+                 name: pulumi.Input[_builtins.str],
+                 permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str name: Name of the permission target.
+        :param pulumi.Input[_builtins.str] name: Name of the permission target.
         """
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "permissions", permissions)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the permission target.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def permissions(self) -> Sequence[_builtins.str]:
+    def permissions(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         return pulumi.get(self, "permissions")
 
     @permissions.setter
-    def permissions(self, value: Sequence[_builtins.str]):
+    def permissions(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "permissions", value)
 
 
 class GetPermissionTargetRepoArgsDict(TypedDict):
-    repositories: Sequence[_builtins.str]
+    repositories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     List of repositories this permission target is applicable for. You can specify the
     name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
     repositories and `ANY LOCAL` for all local repositories. The default value will be `[]` if nothing is specified.
     """
-    actions: NotRequired['GetPermissionTargetRepoActionsArgsDict']
-    excludes_patterns: NotRequired[Sequence[_builtins.str]]
+    actions: NotRequired[pulumi.Input[Optional['GetPermissionTargetRepoActionsArgsDict']]]
+    excludes_patterns: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Pattern of artifacts to exclude.
     """
-    includes_patterns: NotRequired[Sequence[_builtins.str]]
+    includes_patterns: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     Pattern of artifacts to include.
     """
@@ -17759,16 +17759,16 @@ class GetPermissionTargetRepoArgsDict(TypedDict):
 @pulumi.input_type
 class GetPermissionTargetRepoArgs:
     def __init__(__self__, *,
-                 repositories: Sequence[_builtins.str],
-                 actions: Optional['GetPermissionTargetRepoActionsArgs'] = None,
-                 excludes_patterns: Optional[Sequence[_builtins.str]] = None,
-                 includes_patterns: Optional[Sequence[_builtins.str]] = None):
+                 repositories: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 actions: pulumi.Input[Optional['GetPermissionTargetRepoActionsArgs']] = None,
+                 excludes_patterns: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                 includes_patterns: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param Sequence[_builtins.str] repositories: List of repositories this permission target is applicable for. You can specify the
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] repositories: List of repositories this permission target is applicable for. You can specify the
                name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
                repositories and `ANY LOCAL` for all local repositories. The default value will be `[]` if nothing is specified.
-        :param Sequence[_builtins.str] excludes_patterns: Pattern of artifacts to exclude.
-        :param Sequence[_builtins.str] includes_patterns: Pattern of artifacts to include.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] excludes_patterns: Pattern of artifacts to exclude.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] includes_patterns: Pattern of artifacts to include.
         """
         pulumi.set(__self__, "repositories", repositories)
         if actions is not None:
@@ -17780,7 +17780,7 @@ class GetPermissionTargetRepoArgs:
 
     @_builtins.property
     @pulumi.getter
-    def repositories(self) -> Sequence[_builtins.str]:
+    def repositories(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         List of repositories this permission target is applicable for. You can specify the
         name `ANY` in the repositories section in order to apply to all repositories, `ANY REMOTE` for all remote
@@ -17789,49 +17789,49 @@ class GetPermissionTargetRepoArgs:
         return pulumi.get(self, "repositories")
 
     @repositories.setter
-    def repositories(self, value: Sequence[_builtins.str]):
+    def repositories(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "repositories", value)
 
     @_builtins.property
     @pulumi.getter
-    def actions(self) -> Optional['GetPermissionTargetRepoActionsArgs']:
+    def actions(self) -> pulumi.Input[Optional['GetPermissionTargetRepoActionsArgs']]:
         return pulumi.get(self, "actions")
 
     @actions.setter
-    def actions(self, value: Optional['GetPermissionTargetRepoActionsArgs']):
+    def actions(self, value: pulumi.Input[Optional['GetPermissionTargetRepoActionsArgs']]):
         pulumi.set(self, "actions", value)
 
     @_builtins.property
     @pulumi.getter(name="excludesPatterns")
-    def excludes_patterns(self) -> Optional[Sequence[_builtins.str]]:
+    def excludes_patterns(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Pattern of artifacts to exclude.
         """
         return pulumi.get(self, "excludes_patterns")
 
     @excludes_patterns.setter
-    def excludes_patterns(self, value: Optional[Sequence[_builtins.str]]):
+    def excludes_patterns(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "excludes_patterns", value)
 
     @_builtins.property
     @pulumi.getter(name="includesPatterns")
-    def includes_patterns(self) -> Optional[Sequence[_builtins.str]]:
+    def includes_patterns(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         Pattern of artifacts to include.
         """
         return pulumi.get(self, "includes_patterns")
 
     @includes_patterns.setter
-    def includes_patterns(self, value: Optional[Sequence[_builtins.str]]):
+    def includes_patterns(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "includes_patterns", value)
 
 
 class GetPermissionTargetRepoActionsArgsDict(TypedDict):
-    groups: NotRequired[Sequence['GetPermissionTargetRepoActionsGroupArgsDict']]
+    groups: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsGroupArgsDict']]]]]
     """
     Groups this permission applies for.
     """
-    users: NotRequired[Sequence['GetPermissionTargetRepoActionsUserArgsDict']]
+    users: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsUserArgsDict']]]]]
     """
     Users this permission target applies for.
     """
@@ -17839,11 +17839,11 @@ class GetPermissionTargetRepoActionsArgsDict(TypedDict):
 @pulumi.input_type
 class GetPermissionTargetRepoActionsArgs:
     def __init__(__self__, *,
-                 groups: Optional[Sequence['GetPermissionTargetRepoActionsGroupArgs']] = None,
-                 users: Optional[Sequence['GetPermissionTargetRepoActionsUserArgs']] = None):
+                 groups: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsGroupArgs']]]] = None,
+                 users: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsUserArgs']]]] = None):
         """
-        :param Sequence['GetPermissionTargetRepoActionsGroupArgs'] groups: Groups this permission applies for.
-        :param Sequence['GetPermissionTargetRepoActionsUserArgs'] users: Users this permission target applies for.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPermissionTargetRepoActionsGroupArgs']]] groups: Groups this permission applies for.
+        :param pulumi.Input[Sequence[pulumi.Input['GetPermissionTargetRepoActionsUserArgs']]] users: Users this permission target applies for.
         """
         if groups is not None:
             pulumi.set(__self__, "groups", groups)
@@ -17852,123 +17852,123 @@ class GetPermissionTargetRepoActionsArgs:
 
     @_builtins.property
     @pulumi.getter
-    def groups(self) -> Optional[Sequence['GetPermissionTargetRepoActionsGroupArgs']]:
+    def groups(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsGroupArgs']]]]:
         """
         Groups this permission applies for.
         """
         return pulumi.get(self, "groups")
 
     @groups.setter
-    def groups(self, value: Optional[Sequence['GetPermissionTargetRepoActionsGroupArgs']]):
+    def groups(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsGroupArgs']]]]):
         pulumi.set(self, "groups", value)
 
     @_builtins.property
     @pulumi.getter
-    def users(self) -> Optional[Sequence['GetPermissionTargetRepoActionsUserArgs']]:
+    def users(self) -> pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsUserArgs']]]]:
         """
         Users this permission target applies for.
         """
         return pulumi.get(self, "users")
 
     @users.setter
-    def users(self, value: Optional[Sequence['GetPermissionTargetRepoActionsUserArgs']]):
+    def users(self, value: pulumi.Input[Optional[Sequence[pulumi.Input['GetPermissionTargetRepoActionsUserArgs']]]]):
         pulumi.set(self, "users", value)
 
 
 class GetPermissionTargetRepoActionsGroupArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the permission target.
     """
-    permissions: Sequence[_builtins.str]
+    permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
 
 @pulumi.input_type
 class GetPermissionTargetRepoActionsGroupArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 permissions: Sequence[_builtins.str]):
+                 name: pulumi.Input[_builtins.str],
+                 permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str name: Name of the permission target.
+        :param pulumi.Input[_builtins.str] name: Name of the permission target.
         """
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "permissions", permissions)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the permission target.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def permissions(self) -> Sequence[_builtins.str]:
+    def permissions(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         return pulumi.get(self, "permissions")
 
     @permissions.setter
-    def permissions(self, value: Sequence[_builtins.str]):
+    def permissions(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "permissions", value)
 
 
 class GetPermissionTargetRepoActionsUserArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     Name of the permission target.
     """
-    permissions: Sequence[_builtins.str]
+    permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
 
 @pulumi.input_type
 class GetPermissionTargetRepoActionsUserArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 permissions: Sequence[_builtins.str]):
+                 name: pulumi.Input[_builtins.str],
+                 permissions: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str name: Name of the permission target.
+        :param pulumi.Input[_builtins.str] name: Name of the permission target.
         """
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "permissions", permissions)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         Name of the permission target.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def permissions(self) -> Sequence[_builtins.str]:
+    def permissions(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         return pulumi.get(self, "permissions")
 
     @permissions.setter
-    def permissions(self, value: Sequence[_builtins.str]):
+    def permissions(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "permissions", value)
 
 
 class GetRemoteAlpineRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -17976,15 +17976,15 @@ class GetRemoteAlpineRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteAlpineRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -17997,67 +17997,67 @@ class GetRemoteAlpineRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteAnsibleRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18065,15 +18065,15 @@ class GetRemoteAnsibleRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteAnsibleRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18086,67 +18086,67 @@ class GetRemoteAnsibleRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteBowerRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18154,15 +18154,15 @@ class GetRemoteBowerRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteBowerRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18175,67 +18175,67 @@ class GetRemoteBowerRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteCargoRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18243,15 +18243,15 @@ class GetRemoteCargoRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteCargoRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18264,67 +18264,67 @@ class GetRemoteCargoRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteChefRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18332,15 +18332,15 @@ class GetRemoteChefRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteChefRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18353,67 +18353,67 @@ class GetRemoteChefRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteCocoapodsRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18421,15 +18421,15 @@ class GetRemoteCocoapodsRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteCocoapodsRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18442,67 +18442,67 @@ class GetRemoteCocoapodsRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteComposerRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18510,15 +18510,15 @@ class GetRemoteComposerRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteComposerRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18531,67 +18531,67 @@ class GetRemoteComposerRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteConanRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18599,15 +18599,15 @@ class GetRemoteConanRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteConanRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18620,67 +18620,67 @@ class GetRemoteConanRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteCondaRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18688,15 +18688,15 @@ class GetRemoteCondaRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteCondaRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18709,67 +18709,67 @@ class GetRemoteCondaRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteCranRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18777,15 +18777,15 @@ class GetRemoteCranRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteCranRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18798,67 +18798,67 @@ class GetRemoteCranRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteDebianRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18866,15 +18866,15 @@ class GetRemoteDebianRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteDebianRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18887,67 +18887,67 @@ class GetRemoteDebianRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteDockerRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -18955,15 +18955,15 @@ class GetRemoteDockerRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteDockerRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -18976,67 +18976,67 @@ class GetRemoteDockerRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteGenericRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19044,15 +19044,15 @@ class GetRemoteGenericRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteGenericRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19065,67 +19065,67 @@ class GetRemoteGenericRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteGitlfsRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19133,15 +19133,15 @@ class GetRemoteGitlfsRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteGitlfsRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19154,67 +19154,67 @@ class GetRemoteGitlfsRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteGoRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19222,15 +19222,15 @@ class GetRemoteGoRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteGoRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19243,67 +19243,67 @@ class GetRemoteGoRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteGradleRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19311,15 +19311,15 @@ class GetRemoteGradleRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteGradleRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19332,67 +19332,67 @@ class GetRemoteGradleRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteHelmRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19400,15 +19400,15 @@ class GetRemoteHelmRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteHelmRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19421,67 +19421,67 @@ class GetRemoteHelmRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteHelmociRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19489,15 +19489,15 @@ class GetRemoteHelmociRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteHelmociRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19510,67 +19510,67 @@ class GetRemoteHelmociRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteIvyRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19578,15 +19578,15 @@ class GetRemoteIvyRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteIvyRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19599,67 +19599,67 @@ class GetRemoteIvyRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteJetbrainspluginsRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19667,15 +19667,15 @@ class GetRemoteJetbrainspluginsRepositoryContentSynchronisationArgsDict(TypedDic
 @pulumi.input_type
 class GetRemoteJetbrainspluginsRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19688,67 +19688,67 @@ class GetRemoteJetbrainspluginsRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteMavenRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19756,15 +19756,15 @@ class GetRemoteMavenRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteMavenRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19777,67 +19777,67 @@ class GetRemoteMavenRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteNpmRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19845,15 +19845,15 @@ class GetRemoteNpmRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteNpmRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19866,67 +19866,67 @@ class GetRemoteNpmRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteNugetRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -19934,15 +19934,15 @@ class GetRemoteNugetRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteNugetRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -19955,67 +19955,67 @@ class GetRemoteNugetRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteOciRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20023,15 +20023,15 @@ class GetRemoteOciRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteOciRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20044,67 +20044,67 @@ class GetRemoteOciRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteOpkgRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20112,15 +20112,15 @@ class GetRemoteOpkgRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteOpkgRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20133,67 +20133,67 @@ class GetRemoteOpkgRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteP2RepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20201,15 +20201,15 @@ class GetRemoteP2RepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteP2RepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20222,67 +20222,67 @@ class GetRemoteP2RepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemotePubRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20290,15 +20290,15 @@ class GetRemotePubRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemotePubRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20311,67 +20311,67 @@ class GetRemotePubRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemotePuppetRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20379,15 +20379,15 @@ class GetRemotePuppetRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemotePuppetRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20400,67 +20400,67 @@ class GetRemotePuppetRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemotePypiRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20468,15 +20468,15 @@ class GetRemotePypiRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemotePypiRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20489,67 +20489,67 @@ class GetRemotePypiRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteRpmRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20557,15 +20557,15 @@ class GetRemoteRpmRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteRpmRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20578,67 +20578,67 @@ class GetRemoteRpmRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteSbtRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20646,15 +20646,15 @@ class GetRemoteSbtRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteSbtRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20667,67 +20667,67 @@ class GetRemoteSbtRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteSwiftRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20735,15 +20735,15 @@ class GetRemoteSwiftRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteSwiftRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20756,67 +20756,67 @@ class GetRemoteSwiftRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteTerraformRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20824,15 +20824,15 @@ class GetRemoteTerraformRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteTerraformRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20845,67 +20845,67 @@ class GetRemoteTerraformRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
 class GetRemoteVcsRepositoryContentSynchronisationArgsDict(TypedDict):
-    enabled: NotRequired[_builtins.bool]
+    enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
     """
-    properties_enabled: NotRequired[_builtins.bool]
+    properties_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
     """
-    source_origin_absence_detection: NotRequired[_builtins.bool]
+    source_origin_absence_detection: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
     """
-    statistics_enabled: NotRequired[_builtins.bool]
+    statistics_enabled: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
     """
     If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
     """
@@ -20913,15 +20913,15 @@ class GetRemoteVcsRepositoryContentSynchronisationArgsDict(TypedDict):
 @pulumi.input_type
 class GetRemoteVcsRepositoryContentSynchronisationArgs:
     def __init__(__self__, *,
-                 enabled: Optional[_builtins.bool] = None,
-                 properties_enabled: Optional[_builtins.bool] = None,
-                 source_origin_absence_detection: Optional[_builtins.bool] = None,
-                 statistics_enabled: Optional[_builtins.bool] = None):
+                 enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 properties_enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                 source_origin_absence_detection: pulumi.Input[Optional[_builtins.bool]] = None,
+                 statistics_enabled: pulumi.Input[Optional[_builtins.bool]] = None):
         """
-        :param _builtins.bool enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
-        :param _builtins.bool properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
-        :param _builtins.bool source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
-        :param _builtins.bool statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] enabled: If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] properties_enabled: If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
+        :param pulumi.Input[_builtins.bool] source_origin_absence_detection: If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
+        :param pulumi.Input[_builtins.bool] statistics_enabled: If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         if enabled is not None:
             pulumi.set(__self__, "enabled", enabled)
@@ -20934,50 +20934,50 @@ class GetRemoteVcsRepositoryContentSynchronisationArgs:
 
     @_builtins.property
     @pulumi.getter
-    def enabled(self) -> Optional[_builtins.bool]:
+    def enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Remote repository proxies a local or remote repository from another instance of Artifactory. Default value is 'false'.
         """
         return pulumi.get(self, "enabled")
 
     @enabled.setter
-    def enabled(self, value: Optional[_builtins.bool]):
+    def enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="propertiesEnabled")
-    def properties_enabled(self) -> Optional[_builtins.bool]:
+    def properties_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, properties for artifacts that have been cached in this repository will be updated if they are modified in the artifact hosted at the remote Artifactory instance. The trigger to synchronize the properties is download of the artifact from the remote repository cache of the local Artifactory instance. Default value is 'false'.
         """
         return pulumi.get(self, "properties_enabled")
 
     @properties_enabled.setter
-    def properties_enabled(self, value: Optional[_builtins.bool]):
+    def properties_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "properties_enabled", value)
 
     @_builtins.property
     @pulumi.getter(name="sourceOriginAbsenceDetection")
-    def source_origin_absence_detection(self) -> Optional[_builtins.bool]:
+    def source_origin_absence_detection(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory displays an indication on cached items if they have been deleted from the corresponding repository in the remote Artifactory instance. Default value is 'false'
         """
         return pulumi.get(self, "source_origin_absence_detection")
 
     @source_origin_absence_detection.setter
-    def source_origin_absence_detection(self, value: Optional[_builtins.bool]):
+    def source_origin_absence_detection(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "source_origin_absence_detection", value)
 
     @_builtins.property
     @pulumi.getter(name="statisticsEnabled")
-    def statistics_enabled(self) -> Optional[_builtins.bool]:
+    def statistics_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         If set, Artifactory will notify the remote instance whenever an artifact in the Smart Remote Repository is downloaded locally so that it can update its download counter. Note that if this option is not set, there may be a discrepancy between the number of artifacts reported to have been downloaded in the different Artifactory instances of the proxy chain. Default value is 'false'.
         """
         return pulumi.get(self, "statistics_enabled")
 
     @statistics_enabled.setter
-    def statistics_enabled(self, value: Optional[_builtins.bool]):
+    def statistics_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "statistics_enabled", value)
 
 
